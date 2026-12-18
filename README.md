@@ -4,6 +4,9 @@
 
 This project combines H&M transaction history, product information, and product images to support fashion merchandising decisions. The pipeline prepares purchasing trends and co-purchase relationships, builds text and visual similarity indexes, and brings the results together in a Streamlit dashboard. It analyzes historical behavior; it does **not** forecast future sales.
 
+## Data source
+https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/overview
+
 ## Dashboard demo
 
 [Watch the dashboard walkthrough](https://youtu.be/0eFWWxZbS0k).
