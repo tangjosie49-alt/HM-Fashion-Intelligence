@@ -1,0 +1,13 @@
+(.venv) [hadoop@ip-172-31-9-231 ~]$ spark-submit --master yarn hm_dataprep.py
+##### Incremental run: articles
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+articles.csv: 105542 rows in, 105542 rows out
+Saved s3://msba-team2-data/articles.csv
+##### Incremental run: customers
+customers.csv: 1371980 rows in, 1371980 rows out
+Saved s3://msba-team2-data/customers.csv
+##### Incremental run: transactions
+transactions_train.csv: 63576648 rows in, 63576648 rows out
+Saved s3://msba-team2-data/transactions_train.csv
