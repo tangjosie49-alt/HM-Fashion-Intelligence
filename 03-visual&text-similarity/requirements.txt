@@ -1,0 +1,14 @@
+
+# ============================================================
+# H&M Recommendation Engine
+# Vector Database and Product Similarity Backend
+#
+# Python version: 3.9.25
+# Deployment environment: AWS EC2
+# ============================================================
+
+# Persistent vector database and similarity retrieval
+chromadb==1.5.9
+
+# Embedding arrays and numerical operations
+numpy==1.26.4
